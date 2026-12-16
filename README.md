@@ -50,7 +50,15 @@ Chaudhary Charan Singh University
 
 ## 🎯 Career Interests
 
+## 🎯 Career Interests
+
+- Data Analyst
+- Data Scientist
+- Business Analyst
+- Business Intelligence Analyst
 - Data Analytics
-- Business Analytics
+- Machine Learning
+- Predictive Analytics
 - Data Visualization
 - Business Intelligence
+- Statistical Analysis
